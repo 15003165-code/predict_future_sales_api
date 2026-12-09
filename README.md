@@ -11,7 +11,7 @@ Galileo):
 |---|---|
 | Investigación (proyectos 1 y 2) | [Proyecto-1](https://github.com/15003165-code/Proyecto-1) |
 | API de predicción | este repositorio |
-| Web app (Streamlit) | predict_future_sales_webapp |
+| Web app (Streamlit) | [predict_future_sales_webapp](https://github.com/15003165-code/predict_future_sales_webapp) |
 
 ## Cómo levantar el API
 
