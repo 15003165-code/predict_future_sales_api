@@ -117,10 +117,21 @@ Respuesta (200), obtenida al probar el API:
 
 ```json
 {
-  "uuid": "717ed83c-f939-44d2-97dd-b4d1ba56ed73",
-  "item_cnt_month": 4.3557,
-  "timestamp": "2026-12-08 21:01:16"
+  "uuid": "2842ce60-7e55-4b00-90ad-0f3fd99a2d3a",
+  "item_cnt_month": 4.3649,
+  "timestamp": "2026-12-08 21:36:30"
 }
+```
+
+**En Windows**, la consola puede dañar las letras rusas al escribirlas
+dentro del comando (llegan como `??????` y el API advierte en el log que la
+ciudad no se conoce). Para evitarlo, el repositorio trae los ejemplos en
+archivos UTF-8 y se envían con `--data-binary`:
+
+```bash
+curl -X POST http://127.0.0.1:8000/predict_one_row \
+  -H "Content-Type: application/json; charset=utf-8" \
+  --data-binary @ejemplo_fila.json
 ```
 
 Varias filas: el cuerpo es un **arreglo JSON** (sin llave contenedora).
@@ -133,6 +144,11 @@ curl -X POST http://127.0.0.1:8000/predict_multiple_rows \
         "grupo_categoria": "Игры PC", "venta_producto_lag_1": 2.1591,
         "meses_desde_primera_venta": 34, "mes": 11},
        {"lag_1": "abc"}]'
+
+# Mismo ejemplo desde archivo (recomendado en Windows)
+curl -X POST http://127.0.0.1:8000/predict_multiple_rows \
+  -H "Content-Type: application/json; charset=utf-8" \
+  --data-binary @ejemplo_lote.json
 ```
 
 Devuelve un resultado por fila, en el mismo orden. Una fila inválida no

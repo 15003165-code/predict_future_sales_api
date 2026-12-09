@@ -1,0 +1,12 @@
+{
+  "lag_1": 4,
+  "lag_2": 3,
+  "lag_3": 3,
+  "ciudad": "Москва",
+  "tienda_online": 0,
+  "venta_tienda_lag_1": 0.9723,
+  "grupo_categoria": "Игры PC",
+  "venta_producto_lag_1": 2.1591,
+  "meses_desde_primera_venta": 34,
+  "mes": 11
+}
